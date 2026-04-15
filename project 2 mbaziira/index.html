@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Busiika Agri-Digital Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav>
+    <span class="brand">Busiika FarmConnect</span>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#dashboard">Farm Management</a></li>
+      <li><a href="#marketplace">Marketplace</a></li>
+      <li><a href="#trends">Market Trends</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#dashboard" class="primary-btn">Dashboard</a>
+  </nav>
+
+  <header id="home" class="hero">
+    <h1>Digitalising Busiika Agriculture</h1>
+    <p>Coordinate production, avoid market gluts, and connect Busiika farmers with buyers across Kampala.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#dashboard">Open Dashboard</a>
+      <a class="btn-outline" href="#marketplace">Visit Marketplace</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="dashboard" class="section-full">
+      <div class="section">
+        <p class="section-tag">Management</p>
+        <h2>Production Dashboard</h2>
+        <p class="intro">Simple tools for farm managers to log planting cycles and schedule harvests.</p>
+
+        <div class="cards">
+          <div class="card">
+            <h4>Task Scheduler</h4>
+            <p>Plan planting, fertiliser application and harvest dates.</p>
+          </div>
+          <div class="card">
+            <h4>Crop Logs</h4>
+            <p>Keep records of yields, varieties and stock levels.</p>
+          </div>
+          <div class="card">
+            <h4>Inventory</h4>
+            <p>Track seed, fertiliser and harvested produce in one place.</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3>Register a Farm</h3>
+          <form action="#" method="post">
+            <div class="field"><label>Farm Name</label><input type="text" required></div>
+            <div class="field"><label>Manager Name</label><input type="text" required></div>
+            <div class="field"><label>Location</label><input type="text" required></div>
+            <button class="submit-btn" type="submit">Register Farm</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="marketplace" class="section-full grey-bg">
+      <div class="section">
+        <p class="section-tag">Marketplace</p>
+        <h2>Live Marketplace</h2>
+        <div class="products">
+          <article class="product">
+            <img src="images/tomatoes.jpg" alt="Fresh tomatoes">
+            <h4>Tomatoes — 1kg</h4>
+            <p class="price">UGX 2,000 / kg</p>
+            <a class="btn" href="#">Order Now</a>
+          </article>
+
+          <article class="product">
+            <img src="images/bananas.jpeg" alt="Fresh matooke bunches">
+            <h4>Matooke — 1 bunch</h4>
+            <p class="price">UGX 4,500 / bunch</p>
+            <a class="btn" href="#">Order Now</a>
+          </article>
+
+          <article class="product">
+            <img src="images/robusta.jpeg" alt="Robusta coffee cherries">
+            <h4>Robusta Coffee — 1kg</h4>
+            <p class="price">UGX 15,000 / kg</p>
+            <a class="btn" href="#">Order Now</a>
+          </article>
+
+          <div class="market-placeholder">
+            <div class="placeholder-icon">🚚</div>
+            <h3>Looking for more?</h3>
+            <p>More harvests are being logged by farmers right now.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="trends" class="section">
+      <p class="section-tag">Insights</p>
+      <h2>Market Intelligence</h2>
+      <p class="intro">Current price fluctuations across the Busiika region.</p>
+      <div class="chart-image-container">
+        <img src="images/price.jpeg" alt="Market Price Chart" class="trend-img">
+      </div>
+    </section>
+
+    <section id="profiles" class="section-full">
+      <div class="section">
+        <p class="section-tag">Profiles</p>
+        <h2>Farm Profiles</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="avatar">BK</div>
+            <h4>Busiika Family Farm</h4>
+            <p>Vegetables, cassava — Lukuli area</p>
+          </div>
+          <div class="card">
+            <div class="avatar">MK</div>
+            <h4>Muganzi Farm</h4>
+            <p>Tomatoes &amp; coffee — Busiika</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <p class="section-tag">Contact</p>
+      <h2>Contact &amp; Logistics</h2>
+      <p class="intro">Reach out to arrange bulk purchases or pickups.</p>
+      <div class="contact-layout">
+        <div class="contact-details">
+          <h3>Our Details</h3>
+          <p><strong>Location:</strong> Busiika, Wakiso District</p>
+          <p><strong>Email:</strong> hello@busiikafarms.ug</p>
+          <p><strong>WhatsApp:</strong> +256 7XX XXX XXX</p>
+        </div>
+        <div class="contact-form">
+          <div class="field"><label>Your Name</label><input type="text"></div>
+          <div class="field"><label>Email</label><input type="email"></div>
+          <div class="field"><label>Message</label><textarea rows="4"></textarea></div>
+          <button class="submit-btn">Send Message</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-bottom">&copy; 2026 Busiika FarmConnect — www.busiikafarms.ug</div>
+  </footer>
+
+</body>
+</html>
